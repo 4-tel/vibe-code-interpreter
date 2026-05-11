@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec "/home/dmalek/vibe_language/vibe-ide/.venv/bin/python" "/home/dmalek/vibe_language/vibe-ide/vibe.py" "$@"

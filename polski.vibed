@@ -1,0 +1,4 @@
+weź liczby od 1 do 10
+dla każdej liczby:
+    jeśli parzysta - wypisz "parzysta: " i liczbę
+    w przeciwnym razie - wypisz "nieparzysta: " i liczbę
